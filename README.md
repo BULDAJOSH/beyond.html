@@ -7,20 +7,20 @@
 <body style="background-color: lavender; font-family: Arial;">
 
 <center>
-    <h1 style="color: indigo;">🔥 BEYOND THE LIMIT 🔥</h1>
+    <h1 style="color: indigo;"> BEYOND THE LIMIT </h1>
     <p style="color: purple;"><b>Premium Streetwear Collection</b></p>
 
     
-    <a href="#shirts">👕 Shirts</a> |
-    <a href="#shorts">🩳 Shorts</a> |
-    <a href="#jackets">🧥 Jackets</a>
+    <a href="#shirts"> Shirts</a> |
+    <a href="#shorts"> Shorts</a> |
+    <a href="#jackets"> Jackets</a>
 
     <hr width="70%">
 </center>
 
 
 <center>
-    <h2 id="shirts" style="color: indigo;">👕 SHIRT COLLECTION 👕</h2>
+    <h2 id="shirts" style="color: indigo;"> SHIRT COLLECTION </h2>
 
     <table border="1" cellpadding="15" bgcolor="white">
         <tr>
@@ -64,7 +64,7 @@
 
 
 <center>
-    <h2 id="shorts" style="color: indigo;">🩳 SHORTS COLLECTION 🩳</h2>
+    <h2 id="shorts" style="color: indigo;"> SHORTS COLLECTION </h2>
 
     <table border="1" cellpadding="15" bgcolor="white">
         <tr>
@@ -108,7 +108,7 @@
 
 
 <center>
-    <h2 id="jackets" style="color: indigo;">🧥 JACKET COLLECTION 🧥</h2>
+    <h2 id="jackets" style="color: indigo;"> JACKET COLLECTION </h2>
 
     <table border="1" cellpadding="15" bgcolor="white">
         <tr>
@@ -117,6 +117,9 @@
                 <b>Jacket 1</b><br>
                 <span style="color: green;">₱999</span><br><br>
                 <button onclick="alert('Added to cart!')">🛒 Add to Cart</button>
+                <br>
+                <br>
+                <button onclick="alert('thank you for purchasing!')">🛒 Buy Now!</button>
             </td>
 
             <td align="center">
@@ -124,6 +127,9 @@
                 <b>Jacket 2</b><br>
                 <span style="color: green;">₱1099</span><br><br>
                 <button onclick="alert('Added to cart!')">🛒 Add to Cart</button>
+                <br>
+                <br>
+                <button onclick="alert('thank you for purchasing!')">🛒 Buy Now!</button>
             </td>
 
             <td align="center">
@@ -131,6 +137,9 @@
                 <b>Jacket 3</b><br>
                 <span style="color: green;">₱1199</span><br><br>
                 <button onclick="alert('Added to cart!')">🛒 Add to Cart</button>
+                <br>
+                <br>
+                <button onclick="alert('thank you for purchasing!')">🛒 Buy Now!</button>
             </td>
         </tr>
     </table>
